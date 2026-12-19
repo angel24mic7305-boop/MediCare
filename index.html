@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare | Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="login-left">
+            <h1>MediCare</h1>
+            <h2>Your Health, Our Priority.</h2>
+            <p>
+                A smarter way to manage healthcare.
+                Access appointments, medical records
+                and healthcare services in one place.
+            </p>
+        </div>
+
+        <div class="login-right">
+            <div class="login-box">
+
+                <h2>Welcome Back!</h2>
+                <p>Please login to your account.</p>
+
+                <form id="loginForm">
+
+                    <label for="username">Username</label>
+                    <input type="text" id="username"
+                        placeholder="Enter your username" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password"
+                        placeholder="Enter your password" required>
+
+                    <label for="role">Login As</label>
+                    <select id="role">
+                        <option value="Admin">Admin</option>
+                        <option value="Doctor">Doctor</option>
+                        <option value="Patient">Patient</option>
+                    </select>
+
+                    <button type="submit">Login</button>
+
+                    <p id="message"></p>
+
+                </form>
+
+                <p class="login-footer">
+                    MediCare | Smart Hospital Management System
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
