@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>MediCare</h2>
+                <p>Hospital Management</p>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="nav-link active">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>♙</span> Patients
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>✚</span> Doctors
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>▣</span> Appointments
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>▤</span> Medical Records
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>₹</span> Billing
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>⚙</span> Settings
+                </a>
+
+            </nav>
+
+            <a href="index.html" class="logout-link">
+                ↪ Logout
+            </a>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Header -->
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome to your hospital management portal.</p>
+                </div>
+
+                <div class="user-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <strong id="dashboardUsername">Administrator</strong>
+                        <small id="dashboardRole">Admin</small>
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+
+                <div>
+                    <h2>Good Day!</h2>
+                    <p>Here's what's happening at your hospital today.</p>
+                </div>
+
+                <div class="date-box">
+                    <span>Today's Overview</span>
+                    <strong id="currentDate">Hospital Dashboard</strong>
+                </div>
+
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon">♙</div>
+                    <p>Total Patients</p>
+                    <h2>1,248</h2>
+                    <small>Registered patients</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">✚</div>
+                    <p>Total Doctors</p>
+                    <h2>86</h2>
+                    <small>Available specialists</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">▣</div>
+                    <p>Appointments</p>
+                    <h2>32</h2>
+                    <small>Scheduled for today</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">▤</div>
+                    <p>Available Beds</p>
+                    <h2>45</h2>
+                    <small>Currently available</small>
+                </div>
+
+            </section>
+
+            <!-- Dashboard Content -->
+            <section class="dashboard-content">
+
+                <!-- Appointments -->
+                <div class="dashboard-panel appointment-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Recent Appointments</h3>
+                            <p>Overview of scheduled appointments</p>
+                        </div>
+                        <span class="view-label">Today's Schedule</span>
+                    </div>
+
+                    <div class="table-container">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Patient</th>
+                                    <th>Doctor</th>
+                                    <th>Time</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Emily Johnson</td>
+                                    <td>Dr. Smith</td>
+                                    <td>09:30 AM</td>
+                                    <td><span class="status confirmed">Confirmed</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>James Wilson</td>
+                                    <td>Dr. Brown</td>
+                                    <td>10:15 AM</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Sophia Davis</td>
+                                    <td>Dr. Miller</td>
+                                    <td>11:00 AM</td>
+                                    <td><span class="status confirmed">Confirmed</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Daniel Thomas</td>
+                                    <td>Dr. Wilson</td>
+                                    <td>12:30 PM</td>
+                                    <td><span class="status cancelled">Cancelled</span></td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+                <!-- Hospital Activity -->
+                <div class="dashboard-panel activity-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Hospital Overview</h3>
+                            <p>Department availability</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <div>
+                            <strong>Cardiology</strong>
+                            <small>12 Doctors</small>
+                        </div>
+                        <span class="activity-dot"></span>
+                    </div>
+
+                    <div class="activity-item">
+                        <div>
+                            <strong>Neurology</strong>
+                            <small>8 Doctors</small>
+                        </div>
+                        <span class="activity-dot"></span>
+                    </div>
+
+                    <div class="activity-item">
+                        <div>
+                            <strong>Orthopaedics</strong>
+                            <small>10 Doctors</small>
+                        </div>
+                        <span class="activity-dot"></span>
+                    </div>
+
+                    <div class="activity-item">
+                        <div>
+                            <strong>Paediatrics</strong>
+                            <small>9 Doctors</small>
+                        </div>
+                        <span class="activity-dot"></span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <footer class="dashboard-footer">
+                © 2026 MediCare. All Rights Reserved.
+                <span>Smart Hospital Management System</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
